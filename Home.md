@@ -8,4 +8,4 @@ In [commit 0f49ed51e3fafcf4bc6f4bc95638b68e54ef82cc](https://github.com/jinvader
 ![image](https://user-images.githubusercontent.com/97139515/165097336-9f60ad6d-5740-4ad0-8f65-bc5ffad34a70.png)
 ![image](https://user-images.githubusercontent.com/97139515/165097352-9bd40189-0097-4d71-a533-3f86694c6a46.png)
 
-The three images show a single reflector being moved into three different positions.
+The three images show a single reflector being moved into three different positions. These images can be generated from the master branch by running `make all` within the `demo1` sub-directory.
